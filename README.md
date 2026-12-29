@@ -178,9 +178,11 @@ $$
 If at least one variance is positive, the function is strictly concave and the constrained global maximizer is
 
 $$
-\boxed{w_2^*=\operatorname{clip}_{[0,1]}\left(
+\boxed{
+w_2^*=\min\left(1,\max\left(0,
 \frac{L\mu_X-\mu_Y+\sigma_Y^2}{L^2\sigma_X^2+\sigma_Y^2}
-\right)}
+\right)\right)
+}
 $$
 
 with $w_1^*=1-w_2^*$. If both variances are zero, the objective is linear and the best endpoint (or any weight in case of a tie) maximizes modeled growth.
@@ -198,7 +200,11 @@ $$
 $$
 
 $$
-\boxed{w^*=\operatorname{clip}_{[0,1]}\left(\frac{L\mu-r-c}{L^2\sigma^2}\right)}
+\boxed{
+w^*=\min\left(1,\max\left(0,
+\frac{L\mu-r-c}{L^2\sigma^2}
+\right)\right)
+}
 $$
 
 The code handles zero volatility as a separate linear-objective case.
