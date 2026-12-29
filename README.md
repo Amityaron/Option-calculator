@@ -187,7 +187,7 @@ $$
 
 with
 
-$$w_1=1-w_2$$
+$$w_1^*=1-w_2^*$$
 
 If both variances are zero, the objective is linear and the best endpoint (or any weight in case of a tie) maximizes modeled growth.
 
