@@ -185,7 +185,11 @@ w_2^*=\min\left(1,\max\left(0,
 }
 $$
 
-with $w_1^*=1-w_2^*$. If both variances are zero, the objective is linear and the best endpoint (or any weight in case of a tie) maximizes modeled growth.
+with
+
+$$w_1^*=1-w_2^*$$. 
+
+If both variances are zero, the objective is linear and the best endpoint (or any weight in case of a tie) maximizes modeled growth.
 
 ### 1.5 Python research lab — from theory to interactive model
 
